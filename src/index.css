@@ -78,6 +78,9 @@
   * {
     @apply border-border;
   }
+  html {
+    scrollbar-gutter: stable;
+  }
   html,
   body {
     overflow-x: hidden;
