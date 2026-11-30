@@ -65,7 +65,7 @@ const DISCOVERY_DATA: Record<
 export function HomePage() {
   const navigate = useNavigate()
   const [discoveryMode, setDiscoveryMode] = useState<DiscoveryMode>("industry")
-  const [toolsView, setToolsView] = useState<"card" | "compact">("card")
+  const [toolsView, setToolsView] = useState<"card" | "compact">("compact")
 
   const stats = [
     { value: "1,250", label: "Circulars", to: "/circulars" },
@@ -203,17 +203,6 @@ export function HomePage() {
               rightSlot={
                 <div className="flex items-center rounded-full border p-0.5">
                   <button
-                    onClick={() => setToolsView("card")}
-                    className={`rounded-full p-1.5 cursor-pointer transition-colors ${
-                      toolsView === "card"
-                        ? "bg-foreground text-background"
-                        : "text-muted-foreground"
-                    }`}
-                    aria-label="Card view"
-                  >
-                    <LayoutGrid className="h-3 w-3" />
-                  </button>
-                  <button
                     onClick={() => setToolsView("compact")}
                     className={`rounded-full p-1.5 cursor-pointer transition-colors ${
                       toolsView === "compact"
@@ -223,6 +212,17 @@ export function HomePage() {
                     aria-label="Compact view"
                   >
                     <List className="h-3 w-3" />
+                  </button>
+                  <button
+                    onClick={() => setToolsView("card")}
+                    className={`rounded-full p-1.5 cursor-pointer transition-colors ${
+                      toolsView === "card"
+                        ? "bg-foreground text-background"
+                        : "text-muted-foreground"
+                    }`}
+                    aria-label="Card view"
+                  >
+                    <LayoutGrid className="h-3 w-3" />
                   </button>
                 </div>
               }
