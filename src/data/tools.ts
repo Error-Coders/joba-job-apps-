@@ -1,0 +1,126 @@
+import type { NotificationItem, ToolItem } from "@/types"
+
+export const TOOLS: ToolItem[] = [
+  {
+    slug: "age-calculator",
+    name: "Age Calculator",
+    category: "Calculators",
+    shortDescription: "Calculate exact age in years, months, and days for govt job circular cut-offs.",
+  },
+  {
+    slug: "photo-resizer",
+    name: "Photo Resizer",
+    category: "Image & Photo",
+    shortDescription: "Resize passport & Teletalk photos (300×300 px) with aspect ratio lock and download.",
+  },
+  {
+    slug: "signature-resizer",
+    name: "Signature Resizer",
+    category: "Image & Photo",
+    shortDescription: "Crop and resize signature images to 300×80 px for online job portals.",
+  },
+  {
+    slug: "image-compressor",
+    name: "Image Compressor",
+    category: "Image & Photo",
+    shortDescription: "Compress JPG/PNG images to under 100 KB with live quality slider and preview.",
+  },
+  {
+    slug: "pdf-tools",
+    name: "PDF Tools",
+    category: "Documents & PDF",
+    shortDescription: "Merge multiple PDFs or split specific page ranges client-side in your browser.",
+  },
+  {
+    slug: "ocr-scanner",
+    name: "OCR Scanner",
+    category: "Documents & PDF",
+    shortDescription: "Demo text extraction preview from uploaded circular images (simulated).",
+    isDemo: true,
+  },
+  {
+    slug: "document-scanner",
+    name: "Document Scanner",
+    category: "Documents & PDF",
+    shortDescription: "Demo high-contrast monochrome document scan filter & export (client-side).",
+    isDemo: true,
+  },
+  {
+    slug: "cv-builder",
+    name: "CV Builder",
+    category: "Career & Tracking",
+    shortDescription: "Build a clean ATS-friendly CV with live preview and print/PDF export.",
+  },
+  {
+    slug: "cover-letter-generator",
+    name: "Cover Letter Generator",
+    category: "Career & Tracking",
+    shortDescription: "Generate tailored formal cover letters for BD corporate, bank, and NGO roles.",
+  },
+  {
+    slug: "application-tracker",
+    name: "Application Tracker",
+    category: "Career & Tracking",
+    shortDescription: "Track submitted job applications, statuses, and interview dates locally.",
+  },
+  {
+    slug: "salary-calculator",
+    name: "Salary Calculator",
+    category: "Calculators",
+    shortDescription: "Estimate BDT take-home pay, house rent, medical, and PF deductions.",
+  },
+  {
+    slug: "date-calculator",
+    name: "Date Calculator",
+    category: "Calculators",
+    shortDescription: "Count days remaining until exam dates or calculate duration between two dates.",
+  },
+]
+
+export const INITIAL_NOTIFICATIONS: NotificationItem[] = [
+  {
+    id: "notif-1",
+    category: "Job Alerts",
+    title: "47th BCS Circular Published",
+    message: "BPSC announced 3,487 cadre vacancies. Application deadline: Dec 31, 2026.",
+    timestamp: "2h ago",
+    read: false,
+    url: "/circulars/job-01",
+  },
+  {
+    id: "notif-2",
+    category: "Application Deadlines",
+    title: "Closing Soon: BRAC Program Organizer",
+    message: "Only 10 days left to apply for BRAC Ultra-Poor Graduation Program Organizer.",
+    timestamp: "5h ago",
+    read: false,
+    url: "/circulars/job-04",
+  },
+  {
+    id: "notif-3",
+    category: "Exam Updates",
+    title: "Combined 9 Banks Admit Card Live",
+    message: "Download your Senior Officer (General) admit card from BB e-recruitment.",
+    timestamp: "1d ago",
+    read: false,
+    url: "/notices/notice-02",
+  },
+  {
+    id: "notif-4",
+    category: "New Study Materials",
+    title: "New MCQ Set Added: Bangladesh Affairs",
+    message: "Practice 45th & 46th BCS Bangladesh Affairs questions with explanations.",
+    timestamp: "2d ago",
+    read: true,
+    url: "/subjects/bangladesh-affairs",
+  },
+  {
+    id: "notif-5",
+    category: "System Announcements",
+    title: "Welcome to Joba MVP",
+    message: "All bookmarks, applications, and study progress are saved locally on your device.",
+    timestamp: "3d ago",
+    read: true,
+    url: "/settings",
+  },
+]
