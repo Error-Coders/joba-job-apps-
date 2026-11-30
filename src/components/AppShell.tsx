@@ -189,7 +189,7 @@ export function BottomNavigation() {
   const items = [
     { label: "Home", path: "/", icon: Home },
     { label: "Profile", path: "/profile", icon: User },
-    { label: "Ustad AI", path: "/ai", icon: Bot, distinctive: true },
+    { label: "Ustad AI", path: "/ai", icon: Bot },
     { label: "Saved", path: "/saved", icon: Bookmark },
   ]
 
@@ -205,35 +205,6 @@ export function BottomNavigation() {
             item.path === "/"
               ? location.pathname === "/"
               : location.pathname.startsWith(item.path)
-
-          if (item.distinctive) {
-            return (
-              <button
-                key={item.path}
-                onClick={() => navigate(item.path)}
-                className="flex flex-col items-center justify-center gap-0.5 py-1 cursor-pointer"
-              >
-                <span
-                  className={cn(
-                    "flex h-7 w-12 items-center justify-center rounded-full border transition-colors",
-                    active
-                      ? "bg-foreground text-background border-foreground"
-                      : "bg-secondary text-foreground border-border"
-                  )}
-                >
-                  <Icon className="h-4 w-4" />
-                </span>
-                <span
-                  className={cn(
-                    "text-[10px] leading-none",
-                    active ? "font-semibold text-foreground" : "text-muted-foreground"
-                  )}
-                >
-                  {item.label}
-                </span>
-              </button>
-            )
-          }
 
           return (
             <button
